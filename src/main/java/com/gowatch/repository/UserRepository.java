@@ -1,0 +1,14 @@
+package com.gowatch.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import com.gowatch.entity.User;
+import org.springframework.stereotype.Repository;
+
+import java.util.Optional;
+
+@Repository
+public interface UserRepository extends JpaRepository<User, Long> {
+    Optional<User> findByEmail (String email);
+//    Optional<User> existByUsername(String email);
+
+}
